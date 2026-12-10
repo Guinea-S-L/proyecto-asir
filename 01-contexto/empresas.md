@@ -103,3 +103,61 @@ Gerente (1): dirige y prepara presupuestos
 ```text
 …
 ```
+---
+
+# Primera evaluación · Partes D y E
+
+> Pega este bloque **al final** de tu `empresas.md`. Sustituye cada `…` por tu respuesta.
+
+## Parte D · Organización de una empresa
+
+Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+
+**Empresa elegida:** RedesMancha
+
+Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
+
+| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+|---|---|---|
+| Administracion | 1 persona, Administrativo| Facturas y pagos |
+| Atencion al cliente | 2 personas, Tecnicos de soporte |Atienden por telefono  |
+| Tecnicos de sistemas | 5 personas, tecnicos | Instalar redes y wifi y configurar servidores. |
+| Gerente | 1 persona, Jefe | Preparar presupuestos y planificacion de trabajos |
+
+**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+
+Respuesta: El gerente con su planificacion de trabajos
+
+**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+
+Respuesta: El gerente se encarga de visitar al cliente y decir que presupuesto se necesita y si surge dudas pues hace una llamada telefonica a Atencion al cliente y estos s elas resolveran.
+
+## Parte E · Necesidades más demandadas
+
+Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+
+| Empresa | Necesidades informáticas |
+|---|---|
+| Comercio | Red wifi y copias de seguridad |
+| Clínica | Seguridad informática y copias de seguridad |
+| Academia | Red wifi y mantenimiento |
+| Asesoría | Acceso remoto y copias de seguridad |
+| Taller | Red wifi y mantenimiento |
+
+**E1. ¿En cuántas empresas aparece cada necesidad?**
+
+| Necesidad informática | Número de empresas |
+|---|---|
+| Red wifi | 3 |
+| Copias de seguridad | 3 |
+| Seguridad informática | 1 |
+| Mantenimiento | 2 |
+| Acceso remoto | 1 |
+
+**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+
+Respuesta: La red wifi  y las copias de seguridad
+
+**E3. Justifica tu respuesta con los números de E1.**
+
+Respuesta: Porque tanto la red wifi como las copias de seguridad aparecen en 3 empresas, más que el mantenimiento que son 2 empresas, la seguridad informática es 1 y el acceso remoto tambien es 1.
